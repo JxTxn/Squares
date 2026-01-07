@@ -1,0 +1,100 @@
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\bin\Debug\net8.0-windows\CircleSquareTriangle.exe
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\bin\Debug\net8.0-windows\CircleSquareTriangle.deps.json
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\bin\Debug\net8.0-windows\CircleSquareTriangle.runtimeconfig.json
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\bin\Debug\net8.0-windows\CircleSquareTriangle.dll
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\bin\Debug\net8.0-windows\CircleSquareTriangle.pdb
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\obj\Debug\net8.0-windows\CircleSquareTriangle_MarkupCompile.cache
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\obj\Debug\net8.0-windows\CircleSquareTriangle_MarkupCompile.lref
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\obj\Debug\net8.0-windows\CircleSquareTriangle.g.resources
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\obj\Debug\net8.0-windows\CircleSquareTriangle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\obj\Debug\net8.0-windows\CircleSquareTriangle.AssemblyInfoInputs.cache
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\obj\Debug\net8.0-windows\CircleSquareTriangle.AssemblyInfo.cs
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\obj\Debug\net8.0-windows\CircleSquareTriangle.csproj.CoreCompileInputs.cache
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\obj\Debug\net8.0-windows\CircleSquareTriangle.dll
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\obj\Debug\net8.0-windows\refint\CircleSquareTriangle.dll
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\obj\Debug\net8.0-windows\CircleSquareTriangle.pdb
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\obj\Debug\net8.0-windows\CircleSquareTriangle.genruntimeconfig.cache
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\CircleSquareTriangle\obj\Debug\net8.0-windows\ref\CircleSquareTriangle.dll
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.exe
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.deps.json
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.runtimeconfig.json
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.dll
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.pdb
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle_MarkupCompile.cache
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle_MarkupCompile.lref
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.g.resources
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.AssemblyInfoInputs.cache
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.AssemblyInfo.cs
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.csproj.CoreCompileInputs.cache
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.dll
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\obj\Debug\net8.0-windows\refint\CircleSquareTriangle.dll
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.pdb
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.genruntimeconfig.cache
+C:\Users\DEDM\OneDrive - Summacollege O365\vakken\PROGRAMMEREN\Cohort_24_25\Programmeren Basis\Week4\Weekopdracht\Squares\obj\Debug\net8.0-windows\ref\CircleSquareTriangle.dll
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.exe
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.deps.json
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.runtimeconfig.json
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.dll
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.pdb
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle_MarkupCompile.cache
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle_MarkupCompile.lref
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.g.resources
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.AssemblyInfoInputs.cache
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.AssemblyInfo.cs
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.csproj.CoreCompileInputs.cache
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.dll
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\obj\Debug\net8.0-windows\refint\CircleSquareTriangle.dll
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.pdb
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.genruntimeconfig.cache
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Squares\obj\Debug\net8.0-windows\ref\CircleSquareTriangle.dll
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.exe
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.deps.json
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.runtimeconfig.json
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.dll
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.pdb
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle_MarkupCompile.cache
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle_MarkupCompile.lref
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.g.resources
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.AssemblyInfoInputs.cache
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.AssemblyInfo.cs
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.csproj.CoreCompileInputs.cache
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.dll
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\obj\Debug\net8.0-windows\refint\CircleSquareTriangle.dll
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.pdb
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.genruntimeconfig.cache
+C:\Users\curvi\OneDrive\Desktop\Summa\ham\Done\Squares\obj\Debug\net8.0-windows\ref\CircleSquareTriangle.dll
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.exe
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.deps.json
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.runtimeconfig.json
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.dll
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\bin\Debug\net8.0-windows\CircleSquareTriangle.pdb
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle_MarkupCompile.cache
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle_MarkupCompile.lref
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.g.resources
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.AssemblyInfoInputs.cache
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.AssemblyInfo.cs
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.csproj.CoreCompileInputs.cache
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.dll
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\obj\Debug\net8.0-windows\refint\CircleSquareTriangle.dll
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.pdb
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\obj\Debug\net8.0-windows\CircleSquareTriangle.genruntimeconfig.cache
+C:\Users\juste.JSTN\Downloads\Squares\Squares\Squares\obj\Debug\net8.0-windows\ref\CircleSquareTriangle.dll
